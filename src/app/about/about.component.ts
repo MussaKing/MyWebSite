@@ -13,6 +13,13 @@ export class AboutComponent {
   stack = TECH_GROUPS.map(title => ({title, items: TECHS.filter(t => t.group === title)}));
 
   competencies = [
+    'Боты для MAX: webhook, long polling, многошаговые диалоги и проверка прав администратора',
+    'Асинхронная работа с PostgreSQL и SQLite через SQLAlchemy 2, миграции Alembic',
+    'Redis: состояния диалогов, ограничение частоты запросов и изоляция одновременных действий',
+    'Фоновая очередь уведомлений с повторными попытками доставки',
+    'Мониторинг через Prometheus, Alertmanager и HTTP-проверки с уведомлениями в MAX',
+    'Автоматическое тестирование на pytest и pytest-asyncio',
+
     'Веб-приложения на ASP.NET Core, Razor Pages и EF Core',
     'Интерфейсы на React и Vite',
     'Android-приложения на Kotlin и Jetpack Compose',
