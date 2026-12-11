@@ -78,17 +78,6 @@ export class ProjectsComponent {
       active: 0
     },
     {
-      "name": "Платформа мероприятий",
-      "tag": "ВЕБ · REST API",
-      "description": "Веб-платформа с отдельными интерфейсами для участников, организаторов и администраторов.",
-      "features": [
-        "Веб-интерфейсы для разных ролей",
-        "Взаимодействие клиентской и серверной частей по API"
-      ],
-      "screenshots": [],
-      "active": 0
-    },
-    {
       "name": "MussaAntiSpam",
       "tag": "TELEGRAM · МОДЕРАЦИЯ",
       "description": "Бот для модерации групп в Telegram.",
