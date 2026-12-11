@@ -12,26 +12,10 @@ import {TECHS} from "../tech/tech.data";
 export class HomeComponent {
   skills = TECHS;
 
-  stats = [
-    {value: 'REST', label: 'проектирование API'},
-    {value: 'SQL', label: 'оптимизация запросов'}
-  ];
-
   services = [
-    {
-      title: 'Backend-разработка',
-      tag: 'PYTHON · C#',
-      description: 'Серверная логика веб-приложений на Django, Flask и ASP.NET Core.'
-    },
-    {
-      title: 'REST API и интеграции',
-      tag: 'API',
-      description: 'Проектирование API и интеграции с внешними сервисами для автоматизации процессов.'
-    },
-    {
-      title: 'Оптимизация',
-      tag: 'POSTGRESQL',
-      description: 'Ускорение SQL-запросов и backend-логики, поддержка production-систем.'
-    }
+    { title: 'Сервисы для здравоохранения', tag: 'PYTHON · C# · POSTGRESQL', description: 'Разрабатываю и сопровождаю информационные системы: API, интеграции, отчёты и работу с данными.' },
+    { title: 'Мониторинг и боты', tag: 'MAX · TELEGRAM · PROMETHEUS', description: 'Настраиваю проверки доступности, уведомления о сбоях и автоматические сводки. Пишу ботов для команд и сообществ.' },
+    { title: 'Веб- и Android-приложения', tag: 'ANGULAR · REACT · KOTLIN', description: 'Делаю веб-интерфейсы и мобильные приложения с офлайн-режимом, сохранением прогресса и синхронизацией.' },
+    { title: 'Учебные продукты', tag: 'ЕГЭ · LINUX · DEVOPS', description: 'Разрабатываю практикумы, тесты и тренажёры: от информатики до работы с инфраструктурой.' }
   ];
 }

@@ -9,31 +9,21 @@
     </h1>
     <p class="text-lg sm:text-2xl text-gray-700 font-medium mb-6">Инженер · Программист · Преподаватель</p>
     <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto mb-10">
-      Разрабатываю веб-приложения на Python и C#, создаю интерфейсы и Android-приложения.
-      Работаю с API, базами данных и интеграциями, собираю приложения в Docker и обновляю сервисы на сервере.
+      Разрабатываю и сопровождаю цифровые сервисы для здравоохранения. Пишу серверную часть на Python и C#,
+      создаю веб- и Android-приложения, настраиваю ботов и мониторинг, делаю учебные проекты.
     </p>
     <div class="flex flex-wrap justify-center gap-4">
       <a routerLink="/contacts" class="bg-gray-900 text-white px-7 py-3 rounded-full font-medium hover:bg-gray-700 transition-colors">Связаться</a>
+      <a routerLink="/projects" class="glass text-gray-900 px-7 py-3 rounded-full font-medium hover:bg-white transition-colors">Проекты →</a>
       <a routerLink="/about" class="glass text-gray-900 px-7 py-3 rounded-full font-medium hover:bg-white transition-colors">Обо мне →</a>
     </div>
   </div>
 </section>
 
 <section class="px-5 pb-16">
-  <div class="max-w-2xl mx-auto grid sm:grid-cols-2 gap-4">
-    @for (stat of stats; track stat.label) {
-      <div class="glass rounded-2xl p-6 text-center">
-        <p class="text-3xl font-bold gradient-text mb-1">{{ stat.value }}</p>
-        <p class="text-gray-600 text-sm">{{ stat.label }}</p>
-      </div>
-    }
-  </div>
-</section>
-
-<section class="px-5 pb-16">
   <div class="max-w-5xl mx-auto">
-    <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">Чем могу помочь</h2>
-    <div class="grid md:grid-cols-3 gap-6">
+    <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">Что я делаю</h2>
+    <div class="grid sm:grid-cols-2 gap-6">
       @for (service of services; track service.title) {
         <div class="glass card-hover rounded-2xl p-7">
           <p class="text-xs font-semibold tracking-widest text-blue-600 mb-3">{{ service.tag }}</p>

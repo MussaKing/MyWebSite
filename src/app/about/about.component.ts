@@ -17,11 +17,11 @@ export class AboutComponent {
     'Асинхронная работа с PostgreSQL и SQLite через SQLAlchemy 2, миграции Alembic',
     'Redis: состояния диалогов, ограничение частоты запросов и изоляция одновременных действий',
     'Фоновая очередь уведомлений с повторными попытками доставки',
-    'Мониторинг через Prometheus, Alertmanager и HTTP-проверки с уведомлениями в MAX',
+    'Мониторинг через Prometheus и Alertmanager: HTTP-проверки, оповещения и сводки доступности в MAX',
     'Автоматическое тестирование на pytest и pytest-asyncio',
 
     'Веб-приложения на ASP.NET Core, Razor Pages и EF Core',
-    'Интерфейсы на React и Vite',
+    'Веб-интерфейсы на Angular и React, сборка на Vite',
     'Android-приложения на Kotlin и Jetpack Compose',
     'Офлайн-режим, локальный прогресс и синхронизация через Supabase',
     'Авторизация, хеширование данных и ограничение попыток',
@@ -84,6 +84,11 @@ export class AboutComponent {
   ];
 
   helpful = [
+    {
+      icon: '📡',
+      title: 'Мониторинг и боты',
+      description: 'Настрою проверки доступности сервисов и уведомления. Разработаю бота для MAX или Telegram.'
+    },
     {
       icon: '🛠️',
       title: 'Разработка backend',

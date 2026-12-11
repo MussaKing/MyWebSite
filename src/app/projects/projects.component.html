@@ -5,6 +5,8 @@
       <div class="h-1 w-20 rounded bg-gradient-to-r from-blue-600 to-violet-600"></div>
     </div>
 
+    <p class="max-w-3xl mb-8 leading-relaxed">Сервисы для команд, боты и мониторинг, веб- и Android-приложения, учебные продукты. Для закрытых проектов описываю только назначение и общие возможности.</p>
+
     <div class="space-y-8 sm:space-y-10">
     @for (project of projects; track project.name; let n = $index) {
       <article class="glass rounded-3xl p-4 sm:p-6 lg:p-8 grid lg:grid-cols-12 gap-6 lg:gap-10 items-start">
@@ -82,7 +84,7 @@
       <p class="text-3xl sm:text-5xl font-extrabold tracking-tight text-gray-900 mb-4">
         Это лишь <span class="gradient-text">часть моих работ</span>
       </p>
-      <p class="text-base sm:text-lg font-medium text-gray-800 leading-relaxed mb-8">Большинство проектов — коммерческие, поэтому остаются за кадром.</p>
+      <p class="text-base sm:text-lg font-medium text-gray-800 leading-relaxed mb-8">Исходники, данные и рабочие адреса закрытых проектов не публикую.</p>
       <a routerLink="/contacts"
          class="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-violet-600 text-white font-semibold px-8 py-3.5 shadow-lg shadow-violet-500/30 hover:shadow-xl hover:shadow-violet-500/40 hover:-translate-y-0.5 transition-all">
         Обсудить

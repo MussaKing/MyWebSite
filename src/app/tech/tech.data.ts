@@ -12,6 +12,70 @@ export interface Tech {
 
 export const TECHS: Tech[] = [
 {
+  "id": "angular",
+  "name": "Angular",
+  "group": "Фреймворки",
+  "icon": "🅰️",
+  "color": "from-red-500 to-rose-700",
+  "summary": "Компонентные интерфейсы на TypeScript.",
+  "what": "Angular связывает компоненты, шаблоны, формы и маршруты в одном приложении.",
+  "howIUse": [
+    "Развиваю страницы этого портфолио и отдельные маршруты каталога технологий"
+  ],
+  "related": [
+    "git",
+    "cicd"
+  ]
+},
+{
+  "id": "react",
+  "name": "React и Vite",
+  "group": "Фреймворки",
+  "icon": "⚛️",
+  "color": "from-sky-500 to-blue-700",
+  "summary": "Интерактивные веб-приложения.",
+  "what": "React отвечает за интерфейс, а Vite — за локальную разработку и сборку.",
+  "howIUse": [
+    "Делаю страницы теории, задания, таймер экзамена и отображение прогресса в EGENius"
+  ],
+  "related": [
+    "python",
+    "git"
+  ]
+},
+{
+  "id": "compose",
+  "name": "Kotlin и Jetpack Compose",
+  "group": "Фреймворки",
+  "icon": "📱",
+  "color": "from-violet-500 to-purple-700",
+  "summary": "Нативные приложения для Android.",
+  "what": "Jetpack Compose позволяет описывать интерфейс через компоненты и состояние.",
+  "howIUse": [
+    "Создаю учебные Android-приложения с офлайн-режимом и локальным прогрессом"
+  ],
+  "related": [
+    "postgresql",
+    "git"
+  ]
+},
+{
+  "id": "telegram",
+  "name": "Боты для Telegram",
+  "group": "Инструменты",
+  "icon": "💬",
+  "color": "from-sky-500 to-blue-700",
+  "summary": "Автоматизация и модерация групп.",
+  "what": "Telegram Bot API позволяет обрабатывать сообщения и события в чатах.",
+  "howIUse": [
+    "Автоматизирую модерацию, проверки новых участников и защиту от флуда в MussaAntiSpam"
+  ],
+  "related": [
+    "max",
+    "python"
+  ]
+},
+{
   "id": "max",
   "name": "Боты для MAX",
   "group": "Инструменты",

@@ -41,7 +41,6 @@ export class ProjectsComponent {
         'Просмотр презентаций, PDF и таблиц прямо на сайте',
         'Автоматическая публикация на GitHub Pages через GitHub Actions'
       ],
-      github: 'https://github.com/MussaKing/EGEnius',
       screenshots: [
         {src: 'assets/projects/egenius/home.png', caption: 'Главная'},
         {src: 'assets/projects/egenius/tasks.png', caption: 'Задания'},
@@ -77,6 +76,75 @@ export class ProjectsComponent {
         {src: 'assets/projects/muslimpath/prayer.png', caption: 'Намаз'}
       ],
       active: 0
+    },
+    {
+      "name": "COZ.Puls",
+      "tag": "МОНИТОРИНГ · MAX",
+      "description": "Бот для мониторинга доступности сервисов и информирования команды в MAX.",
+      "features": [
+        "Сводки по расписанию и по запросу",
+        "Уведомления о сбоях и восстановлении доступности",
+        "HTTP-проверки, Prometheus и Alertmanager"
+      ],
+      "screenshots": [],
+      "active": 0
+    },
+    {
+      "name": "Платформа мероприятий",
+      "tag": "ВЕБ · REST API",
+      "description": "Веб-платформа с отдельными интерфейсами для участников, организаторов и администраторов.",
+      "features": [
+        "Веб-интерфейсы для разных ролей",
+        "Взаимодействие клиентской и серверной частей по API"
+      ],
+      "screenshots": [],
+      "active": 0
+    },
+    {
+      "name": "MussaAntiSpam",
+      "tag": "TELEGRAM · МОДЕРАЦИЯ",
+      "description": "Бот для модерации групп в Telegram.",
+      "features": [
+        "Проверка новых участников",
+        "Защита от спама, флуда и подозрительных ссылок"
+      ],
+      "links": [
+        {
+          "label": "Открыть на GitHub ↗",
+          "href": "https://github.com/MussaKing/MussaAntiSpam"
+        }
+      ],
+      "screenshots": [],
+      "active": 0
+    },
+    {
+      "name": "Балкарский язык",
+      "tag": "ANDROID · KOTLIN · JETPACK COMPOSE",
+      "description": "Прототип Android-приложения для изучения балкарского языка.",
+      "features": [
+        "Уроки, разговорник и упражнения на перевод",
+        "Интервальные повторения и локальное сохранение прогресса",
+        "Языковые материалы требуют проверки носителем перед выпуском"
+      ],
+      "screenshots": [],
+      "active": 0
+    },
+    {
+      "name": "DevOps для разработчиков",
+      "tag": "LINUX · DEVOPS · ОБУЧЕНИЕ",
+      "description": "Интерактивный курс с уроками, тестами и итоговым экзаменом.",
+      "features": [
+        "13 модулей и 43 урока",
+        "Практические инструменты для самостоятельного обучения"
+      ],
+      "links": [
+        {
+          "label": "Открыть на GitHub ↗",
+          "href": "https://github.com/MussaKing/devops-course"
+        }
+      ],
+      "screenshots": [],
+      "active": 0
     }
   ];
 }
